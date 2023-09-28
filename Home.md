@@ -1,6 +1,7 @@
 Welcome to the DialogueCreatorForGames wiki!
 # About the creators
 **Dialoggers**
+![logo](https://github.com/taliyos/DialogueCreatorForGames/assets/117529109/c5801fa8-18af-455c-ade9-99259c890737)
 
 _The Creators of Text Editors with Sparkles!_
 
