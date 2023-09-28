@@ -1,3 +1,3 @@
 Welcome to the DialogueCreatorForGames wiki!
 
-* Headong
+# About the creators: Dialoggers
