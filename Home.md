@@ -1,3 +1,3 @@
 Welcome to the DialogueCreatorForGames wiki!
 
-# About the creators: _**Dialoggers**_
+About the creators: **Dialoggers**
