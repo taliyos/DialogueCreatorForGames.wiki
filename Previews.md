@@ -8,6 +8,13 @@ When creating text, it's important that the user can immediately preview their d
 ## Technical Setup
 Previews are run using QTWebEngine and require MSVC to be used as the compiler. While this isn't the QT documentation, it should be noted that this is because QTWebEngine utilizes chromium, which doesn't support the Mingw compiler.
 
+### How to install MSVC
+MSVC must be installed through Visual Studio. Assuming Visual Studio is installed, you can open the "Visual Studio Installer". With Visual Studio Installer open:
+1) Click modify on Visual Studio Community 2022
+2) Select "Desktop development with C++"
+3) Click "Modify"
+4) Wait for the installer to complete
+
 ### How to setup project with MSVC
 If you already have QT installed, you can setup MSVC by following these steps.
 1. Open QT Maintenance Tool
