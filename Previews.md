@@ -17,6 +17,6 @@ If you already have QT installed, you can setup MSVC by following these steps.
 5. Update! (It may take a while)
 6. Delete the CMAKE .user files from the project's source directory
 7. Open Qt Creator and open the CMAKE file, which should ask for a configuration
-8. Under the configurations, make sure only MSVC is checked, then click "Okay"
+8. Under the configurations, make sure only MSVC is checked, then click "Configure Project"
 
 And that's all!
