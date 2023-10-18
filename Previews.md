@@ -10,7 +10,7 @@ Previews are run using QTWebEngine and require MSVC to be used as the compiler. 
 
 ### How to setup project with MSVC
 If you already have QT installed, you can setup MSVC by following these steps.
-1. Open QT Maintence Tool
+1. Open QT Maintenance Tool
 2. Login
 3. Add or Remove components
 4. Under the "Qt" section, check Qt 6.6.0a. Specifically MSVC 2019 64-bit. The other options are not required for previews, though they may be required for other aspects of the application.
