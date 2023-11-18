@@ -10,4 +10,5 @@ To install DuckX:
 To install nlohmann Json:
 1. Create a repository
 2. Navigate to the repository and run `git clone https://github.com/nlohmann/json.git`
-3. Copy the file `<json repository>\include\json.h` to `<DuckX include repository>`
+3. Copy the file `<json repository>\include\nhlohmann\json.h` to `<DuckX include repository>`
+4. Copy the folder `<json repository>\include\nhlohmann` to `<DuckX include repository>`
